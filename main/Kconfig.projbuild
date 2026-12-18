@@ -1,0 +1,32 @@
+menu "Bluetooth IO Control"
+
+    config WS2812_GPIO
+        int "WS2812 data GPIO"
+        range 0 21
+        default 8
+        help
+            GPIO connected to the onboard WS2812 data pin.
+            On the ESP32-C3-DevKitM-1 this is GPIO8.
+
+    config CTRL_PIN_1_GPIO
+        int "Control pin 1 GPIO"
+        range 0 21
+        default 3
+        help
+            First general purpose output pin controlled over BLE.
+
+    config CTRL_PIN_2_GPIO
+        int "Control pin 2 GPIO"
+        range 0 21
+        default 4
+        help
+            Second general purpose output pin controlled over BLE.
+
+    config CTRL_PIN_3_GPIO
+        int "Control pin 3 GPIO"
+        range 0 21
+        default 5
+        help
+            Third general purpose output pin controlled over BLE.
+
+endmenu

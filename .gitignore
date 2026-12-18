@@ -1,0 +1,12 @@
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+.vscode/
+release/
+*.apk
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
